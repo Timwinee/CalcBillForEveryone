@@ -1,0 +1,351 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+/* Reset and base styles  */
+* {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Links */
+a, a:link, a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Common */
+aside, nav, footer, header, section, main {
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul, ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Form */
+input, textarea, button, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button, input[type=submit] {
+  display: inline-block;
+  box-shadow: none;
+  background-color: transparent;
+  background: none;
+  cursor: pointer;
+}
+
+input:focus, input:active,
+button:focus, button:active {
+  outline: none;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+label {
+  cursor: pointer;
+}
+
+legend {
+  display: block;
+}
+
+input[type=file] {
+  max-width: 100%;
+}
+
+.btn {
+  transition: 0.3s;
+}
+.btn:active {
+  transform: translateY(5px);
+}
+
+body {
+  font-family: "Space Mono", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: teal;
+  padding-top: 100px;
+}
+body form {
+  max-width: 920px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 32px;
+  align-items: center;
+  background: white;
+}
+body form span {
+  color: rgb(225, 116, 87);
+  font-size: 16px;
+  font-weight: 700;
+}
+body form .bill-input-section {
+  max-width: 380px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+body form .bill-input-section .enter-bill {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  color: rgb(94, 122, 125);
+  font-weight: 700;
+}
+body form .bill-input-section .enter-bill .div-bil-inp {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: rgb(243, 249, 250);
+  margin-top: 6px;
+}
+body form .bill-input-section .enter-bill .div-bil-inp h2 {
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(158, 187, 189);
+}
+body form .bill-input-section .enter-bill .div-bil-inp .bill-inp {
+  padding: 6px 17px 6px 20px;
+  display: flex;
+  text-align: right;
+  color: rgb(0, 71, 75);
+  font-size: 24px;
+  font-weight: 700;
+  max-width: 300px;
+}
+body form .bill-input-section .enter-bill .div-bil-inp .bill-inp::-moz-placeholder {
+  opacity: 35%;
+}
+body form .bill-input-section .enter-bill .div-bil-inp .bill-inp::placeholder {
+  opacity: 35%;
+}
+body form .bill-input-section .enter-bill .first-bill-span {
+  transform: translate(260px);
+  margin-top: 7px;
+}
+body form .bill-input-section .select-percent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+body form .bill-input-section .select-percent h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(94, 122, 125);
+  margin-bottom: 16px;
+}
+body form .bill-input-section .select-percent .percents-unit {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 14px;
+  -moz-column-gap: 14px;
+       column-gap: 14px;
+}
+body form .bill-input-section .select-percent .percents-unit .choose-percent {
+  width: 117px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(0, 71, 75);
+  border-radius: 5px;
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+body form .bill-input-section .select-percent .percents-unit .choose-percent:hover {
+  background: rgb(159, 232, 223);
+  color: rgb(0, 71, 75);
+}
+body form .bill-input-section .select-percent .percents-unit .active-btn-inpt {
+  background: rgb(159, 232, 223);
+  color: rgb(0, 71, 75);
+}
+body form .bill-input-section .select-percent .percents-unit .own-percent {
+  max-width: 117px;
+  width: 100%;
+  background: rgb(243, 249, 250);
+  border-radius: 5px;
+  padding: 6px 16px;
+  color: rgb(0, 71, 75);
+  font-size: 24px;
+  font-weight: 700;
+  text-align: right;
+  border: solid 2px rgba(38, 194, 173, 0);
+}
+body form .bill-input-section .select-percent .percents-unit .own-percent:focus {
+  border: solid 2px rgb(38, 194, 174);
+}
+body form .bill-input-section .select-percent .percents-unit .own-percent::-moz-placeholder {
+  font-size: 24px;
+  color: rgb(84, 120, 120);
+  font-weight: 700;
+}
+body form .bill-input-section .select-percent .percents-unit .own-percent::placeholder {
+  font-size: 24px;
+  color: rgb(84, 120, 120);
+  font-weight: 700;
+}
+body form .bill-input-section .enter-num-people {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(94, 122, 125);
+}
+body form .bill-input-section .enter-num-people .div-people-inp {
+  width: 100%;
+  background: rgb(243, 249, 250);
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 17px;
+  margin-top: 6px;
+}
+body form .bill-input-section .enter-num-people .div-people-inp .num-people-inp {
+  border: solid 2px rgba(225, 113, 82, 0);
+  width: 200px;
+  text-align: right;
+  line-height: 100%;
+  font-weight: 700;
+  color: rgb(0, 71, 75);
+  font-size: 24px;
+}
+body form .bill-input-section .enter-num-people .num-span-people {
+  color: rgb(225, 116, 87);
+}
+body form .right-side {
+  background: rgb(0, 71, 75);
+  max-width: 413px;
+  width: 100%;
+  border-radius: 15px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+body form .right-side .tip-amount {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+body form .right-side .tip-amount .per-person {
+  width: 100px;
+}
+body form .right-side .tip-amount .per-person h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  text-transform: capitalize;
+}
+body form .right-side .tip-amount .per-person p {
+  font-size: 13px;
+  font-weight: 700;
+  color: rgb(127, 157, 159);
+  line-height: 100%;
+}
+body form .right-side .tip-amount .per-person-bill {
+  display: flex;
+  margin-bottom: 25px;
+}
+body form .right-side .tip-amount .per-person-bill h1,
+body form .right-side .tip-amount .per-person-bill span {
+  font-size: 48px;
+  font-weight: 700;
+  color: rgb(38, 194, 174);
+  letter-spacing: -1px;
+  line-height: 100%;
+}
+body form .right-side .btn-margin {
+  margin-top: 100px;
+}
+body form .right-side .btn-reset {
+  max-width: 333px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(38, 194, 174);
+  border-radius: 5px;
+  height: 40px;
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(0, 71, 75);
+  line-height: 100%;
+  margin-bottom: 20px;
+}
+body form .right-side .btn-reset:hover {
+  background: rgb(159, 232, 223);
+}
+
+.hide {
+  display: none !important;
+}
+
+.valid-shake {
+  border: solid 2px rgb(225, 112, 82) !important;
+  animation-name: shake;
+  animation-duration: 0.5s;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(-10px);
+  }
+  25% {
+    transform: translate(10px);
+  }
+  50% {
+    transform: translate(-10px);
+  }
+  75% {
+    transform: translate(10px);
+  }
+  100% {
+    transform: translate(-10px);
+  }
+}/*# sourceMappingURL=style.css.map */
